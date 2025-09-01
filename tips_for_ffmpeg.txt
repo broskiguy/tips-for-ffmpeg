@@ -1,13 +1,3 @@
-Universal media converter
-usage: ffmpeg [options] [[infile options] -i infile]... {[outfile options] outfile}...
-
-Getting help:
-    -h      -- print basic options
-    -h long -- print more options
-    -h full -- print all options (including all format and codec specific options, very long)
-    -h type=name -- print all options for the named decoder/encoder/demuxer/muxer/filter/bsf/protocol
-    See man ffmpeg for detailed description of the options.
-
 Per-stream options can be followed by :<stream_spec> to apply that option to specific streams only. <stream_spec> can be a stream index, or v/a/s for video/audio/subtitle (see manual for full syntax).
 
 Print help / information / capabilities:
@@ -16971,4 +16961,3 @@ h266_metadata_bsf AVOptions:
      pass            0            ...V....B..
      insert          1            ...V....B..
      remove          2            ...V....B..
-
